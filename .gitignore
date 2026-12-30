@@ -1,0 +1,16 @@
+# Local data and outputs (never commit raw/restricted monitoring data)
+data/
+results/
+*.npz
+*.npy
+*.xls
+*.xlsx
+*.csv
+*.parquet
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
